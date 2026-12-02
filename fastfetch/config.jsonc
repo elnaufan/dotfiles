@@ -1,0 +1,61 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/master/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/shore.txt",
+    "padding": {
+      "top": 0,
+      "right": 4,
+      "left": 1,
+    }
+  },
+    "display": {
+      "separator": " ",
+      "key": {
+      "width": 0
+    }
+  },
+ "modules": [
+    {
+            "type": "os",
+            "key": " os",
+    },
+    {
+            "type": "kernel",
+            "key": "󰌽 kernul",
+    },
+    {
+            "type": "wm",
+            "key": "󱂬 wm",
+    },
+    {
+            "type": "command",
+            "key": "󰞷 shell",
+            "text": "printf 'fih'"
+    },
+    {
+            "type": "command",
+            "key": " cpu",
+            "text": "lscpu | awk -F': ' '/Model name/ {match($2, /i[3579]-[0-9A-Za-z]+/); print substr($2, RSTART, RLENGTH); exit}'"
+    },
+    {
+            "type": "memory",
+            "key": "󰑭 mem",
+    },
+    {
+            "type": "disk",
+            "key": "󰋊 dih",
+            "folders": ["/"],
+            "format": "{size-used} / {size-total} ({size-percentage})"
+    },
+    {
+            "type": "uptime",
+            "key": "󱑏 uptime" ,
+    },
+    "break",
+        {
+            "type": "colors",
+            "symbol": "circle"
+        }
+  ]
+}
